@@ -1,52 +1,48 @@
 # Contributing to the Cybersecurity Career Roadmap & Handbook
 
-Thank you for your interest in contributing to this handbook. Our goal is to maintain the most thorough, accurate, and practical open-source guide to cybersecurity careers available on GitHub.
-
-Contributions from practitioners, educators, hiring managers, and students are warmly welcomed.
+Thank you for helping keep this handbook accurate, up-to-date, and genuinely useful for learners aiming from Day 1 to top 0.0001% mastery. Contributions from practitioners, researchers, educators, hiring managers, and students are welcome.
 
 ---
 
 ## How You Can Contribute
 
-You can contribute in several key ways:
-
-1. **Suggest a New Role:** The cybersecurity landscape evolves rapidly (e.g., AI/ML Security, Quantum Cryptography, Firmware/Hardware Security). If an emerging or established role is missing, propose it using our role structure.
-2. **Update Tools or Certifications:** Tools deprecate, frameworks shift, and certification bodies update their tracks. If you spot an outdated tool, a broken link, or a new vendor-neutral certification, submit a correction.
-3. **Refine Explanations:** If a concept, scenario, or skill explanation can be made clearer or more practically grounded, suggestions are welcome.
-4. **Translations (i18n):** Help make this resource accessible worldwide by translating chapters into additional languages.
+1. **Propose a New Specialization:** Submit emerging roles using the role format below (open an issue with the Role Proposal template first to avoid duplicate effort).
+2. **Update Tools, Certifications, or Standards:** Flag deprecated tools, retired exams, or updated frameworks (MITRE ATT&CK, OWASP, NIST, ISO, EU AI Act).
+3. **Sharpen Explanations & Scenarios:** Replace vague prose with tighter technical precision or real, anonymized operational scenarios.
+4. **Architecture Diagrams:** Contributions must follow the repository's unified light-notebook diagram theme and include the freshly rendered `.png`.
+5. **Translations (i18n):** Translate chapters while preserving all section anchor IDs.
 
 ---
 
-## Role Contribution Standards
+## Standard Role Contribution Format
 
-To keep the handbook consistent, every role must follow the standard 7-part format:
+Every role in Chapters 2 and 3 follows this exact 8-element structure plus the Elite Benchmark:
 
-1. **Role Header:** Title, section number, and a one-line professional tagline.
-2. **Definition:** Plain-language, jargon-light explanation of day-to-day responsibilities.
-3. **Why This Role Matters:** The business impact and defense value.
-4. **Skills Table:** Specific competencies, proficiency level (Foundational / Intermediate / Advanced), and why each skill matters.
-5. **Tools Table:** Actual industry tools, primary purpose, and required skill level.
-6. **Real-World Scenario:** Concrete, realistic incident or operational scenario grounded in recognized frameworks (MITRE ATT&CK, NIST, OWASP).
-7. **Certification & Career Progression:** Multi-tier certification options (Beginner / Intermediate / Advanced) and typical career progression milestones.
+1. **Role Header & Tagline:** Section number, title, backward-compatible `<a id="...">` anchor, and a one-line operational tagline.
+2. **Definition:** Plain-language explanation of day-to-day work and exact boundaries vs. adjacent roles.
+3. **Why This Role Matters:** Real-world threat exposure and business impact.
+4. **Core Skills Table:** Skill, Proficiency Level (Foundational / Intermediate / Advanced / Elite), and why it matters.
+5. **Essential Tools Table:** Active, verified tools, primary purpose, and required skill level (zero dead/abandoned tools).
+6. **Real-World Scenario:** Realistic incident, assessment, or engineering scenario grounded in recognized standards (MITRE ATT&CK v19/v20, OWASP 2025 / LLM / ASI, NIST SP 800-61 Rev. 3, NIST CSF 2.0, IEC 62443).
+7. **Certification Roadmap:** Active Beginner, Intermediate, and Advanced certifications with accurate issuing bodies.
+8. **Career Progression & Top 0.0001% Elite Benchmark:** Realistic career arc plus concrete mastery signals separating top practitioners from generalists.
+9. **Key Takeaway:** One concise, memorable insight.
 
 ---
 
 ## Submission Workflow
 
-1. Fork the repository to your own GitHub account.
-2. Create a focused branch for your changes:
-   ```bash
-   git checkout -b update/add-threat-hunting-tools
-   ```
-3. Make your modifications in the relevant document under `chapters/`, `TRACKER.md`, or `README.md`.
-4. Verify all markdown formatting, tables, and links render properly.
-5. Submit a Pull Request with a clear description of what you changed and why.
+1. Fork the repository.
+2. Create a focused branch (e.g., `update/add-pqc-tooling`).
+3. Edit the relevant files in `chapters/`, `media/`, `TRACKER.md`, `CHANGELOG.md`, or `README.md`. Record any notable additions, changes, removals, or fixes under `[Unreleased]` in `CHANGELOG.md`.
+4. Verify zero broken internal links, zero missing anchors, clean Markdown tables, and zero em-dashes.
+5. Open a Pull Request clearly describing what changed and citing authoritative sources for any factual/standard updates.
 
 ---
 
-## Ground Rules and Quality Standards
+## Quality & Style Ground Rules
 
-- **Ethical Integrity:** Content must focus strictly on authorized, ethical security practices. Material describing malware distribution, unauthorized exploits, or harmful activities will not be accepted.
-- **Accurate Grounding:** Ground scenarios and references in established industry standards (MITRE ATT&CK, NIST CSF, ISO 27001, OWASP, CIS Controls).
-- **Tone and Style:** Write in an objective, professional, and accessible voice. Avoid ungrounded buzzwords, hyperbolic marketing claims, and artificial placeholders.
-- **Punctuation Note:** Use standard punctuation (hyphens, commas, colons, or parentheses) rather than em-dashes.
+- **Ethical Integrity:** Offensive techniques must stay strictly framed around authorized, written-scope testing and defense validation.
+- **Accuracy First:** Cite current standards and active tools/certifications. Verify retired credentials and superseded frameworks before referencing them.
+- **Human, Zero-Fluff Tone:** Write cleanly and directly. Avoid robotic phrasing, filler buzzwords, or marketing hype.
+- **Punctuation Rule:** Do not use em-dashes anywhere in markdown, diagrams, or code. Use hyphens, commas, colons, or parentheses instead.
