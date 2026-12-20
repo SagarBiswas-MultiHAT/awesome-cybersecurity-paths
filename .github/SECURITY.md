@@ -2,7 +2,7 @@
 
 ## Scope
 
-This repository contains educational documentation (Markdown, SVG diagrams, and related assets). It does not include executable code, APIs, or backend services.
+This repository contains educational documentation (Markdown, PNG diagrams, and related assets). It does not include executable code, APIs, or backend services.
 
 Security reports for this project are limited to:
 
