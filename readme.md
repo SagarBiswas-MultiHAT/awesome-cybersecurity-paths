@@ -53,6 +53,18 @@
 
 <br>
 
+<details>
+<summary><strong>Reading Guide</strong></summary>
+
+<br/>
+
+- It is recommended to use a mobile device because there are over 16 high-quality diagrams, which you can easily zoom in and out on mobile.
+- Avoid using the GitHub app on mobile; instead, access GitHub through your browser in desktop view.
+- Are you facing any problems? Is there anything difficult to understand? Do you have any suggestions? Join the conversation and drop a comment in [GitHub Discussions](https://github.com/SagarBiswas-MultiHAT/awesome-cybersecurity-paths/discussions/5). Community feedback and contributions are always welcome.
+- For broken links, typos, payload errors, or bug reports, please [open an issue](https://github.com/SagarBiswas-MultiHAT/awesome-cybersecurity-paths/issues).
+
+</details>
+
 <a id="whats-new"></a>
 ## What's New in the Third Edition (2027 Elite Standard)
 
